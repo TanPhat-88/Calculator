@@ -1,0 +1,76 @@
+html {
+  box-sizing: border-box;
+  height: 100%;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  align-items: center;
+  background-color: black;
+  display: flex;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
+    "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-display: swap;
+  height: inherit;
+  justify-content: center;
+}
+
+.wrapper {
+  border: 1px solid #f59c06;
+  padding: 20px 35px;
+  border-radius: 10px;
+  flex-basis: 400px;
+  height: 540px;
+}
+
+.screen {
+  color: white;
+  font-size: 35px;
+  overflow: auto;
+  padding: 20px;
+  text-align: right;
+  width: 326px;
+}
+
+.calcBtnRow {
+  display: flex;
+  justify-content: space-between;
+  margin: 5% 0;
+}
+
+.node {
+  border: 1px solid #313131;
+  border-radius: 100%;
+  color: white;
+  background-color: #313131;
+  flex-basis: 20%;
+  font-family: inherit;
+  font-size: 24px;
+  height: 65px;
+}
+
+.node:last-child {
+  border: 1px solid #f59c06;
+  background-color: #f59c06;
+}
+
+.node:hover {
+  background-color: #5c5c5e;
+}
+
+.node:last-child:hover {
+  background-color: #fbd79a;
+}
+
+.double {
+  flex-basis: 47%;
+  border-radius: 40px;
+}
